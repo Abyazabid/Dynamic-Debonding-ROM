@@ -1,0 +1,21 @@
+# MATLAB backup and temporary files
+*.asv
+*.m~
+*.mlx~
+*.autosave
+*.tmp
+
+# MATLAB and Simulink generated files
+*.mex*
+*.slxc
+slprj/
+codegen/
+sccprj/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
