@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite this repository."
+title: "Dynamic Debonding Reduced-Order Model for Sandwich Single Cantilever Beams"
+type: software
+authors:
+  - family-names: "Nguyen"
+    given-names: "Minh Hung"
+  - family-names: "Abyaz"
+    given-names: "Abid"
+  - family-names: "Kardomateas"
+    given-names: "George A."
+repository-code: "https://github.com/Abyazabid/Dynamic-Debonding-ROM"
+keywords:
+  - Dynamic debonding
+  - Fracture mechanics
+  - Reduced-order modelling
+  - Elastic foundation theory
+  - Timoshenko beam theory
+  - Finite difference method
+  - Sandwich structures
